@@ -131,6 +131,14 @@ I'm currently looking for an **internship** where I can apply what I've learned,
 
 </div>
 
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=zyrex1a&bg_color=0D1117&color=7C3AED&line=A78BFA&point=FFFFFF&area=true&area_color=7C3AED&hide_border=true&radius=12" alt="Contribution activity graph" width="100%"/>
+
+</div>
+
 ---
 
 ## 🤝 Let's connect
